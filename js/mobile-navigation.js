@@ -41,6 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 menuIcon.classList.remove('hidden');
                 closeIcon.classList.add('hidden');
             }
+            menuToggle.setAttribute('aria-expanded', 'false');
         } else {
             // Open menu - save scroll position and lock
             scrollPosition = window.pageYOffset || document.documentElement.scrollTop;
@@ -52,6 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 menuIcon.classList.add('hidden');
                 closeIcon.classList.remove('hidden');
             }
+            menuToggle.setAttribute('aria-expanded', 'true');
         }
     };
 
@@ -74,6 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
             body.style.width = '';
             body.style.left = '';
             body.style.right = '';
+            menuToggle.setAttribute('aria-expanded', 'false');
         }
     };
 
